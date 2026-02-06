@@ -16,6 +16,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  position: relative; 
+  min-height: 100vh; 
 }
 
 @media (max-height: 500px) {
@@ -28,12 +30,10 @@ body {
   width: 15rem;
   height: 10rem;
   position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  bottom: 0;
-  margin: auto;
-  /* suas propriedades existentes continuam aqui... */
+  left: 50%; 
+  top: 50%; 
+  transform: translate(-50%, -50%); 
+  margin: 0;
 }
 
 @media (min-width: 400px) and (max-width: 600px) {
@@ -50,11 +50,6 @@ body {
   }
 }
 
-@media (min-width: 600px) and (min-height: 600px) {
-  .envelop {
-    bottom: 20%;
-  }
-}
 
 .envelop__front-paper {
   width: 100%;
